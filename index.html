@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rawan Mohamed Ahmed - Frontend Developer, AI Engineer, and Graphic Designer Portfolio.">
+    <title>Rawan Mohamed Ahmed | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Ambient Glows -->
+    <div class="bg-glow top-left"></div>
+    <div class="bg-glow bottom-right"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">RAWAN<span style="color: var(--primary);">.</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#experience" class="nav-item">Experience</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content reveal">
+            <h1>Hi, I'm <span class="gradient-text">Rawan Mohamed</span></h1>
+            <div class="typing-container">
+                I am a <span class="typing-text" id="typing-text"></span>
+            </div>
+            <p class="hero-desc">
+                Combining technology, creativity, and education to build innovative digital solutions. Currently specializing in front-end development, graphic design, and artificial intelligence.
+            </p>
+            <div class="btn-group">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I am a passionate undergraduate student at <strong>Cairo University</strong>, Department of Educational Technology. My journey revolves around the intersection of technology, artificial intelligence, web development, and digital media production.
+                    </p>
+                    <p>
+                        With a strong foundation in <strong>Frontend Development (HTML, CSS, JS)</strong>, I have successfully built responsive websites and digital portfolios for various clients. Beyond coding, I am an active <strong>Graphic Designer</strong> and Video Editor, allowing me to craft not just functional, but visually stunning and engaging digital experiences.
+                    </p>
+                    <p>
+                        My continuous pursuit of knowledge has led me to explore Python Programming, Machine Learning, C++, and Database Design, pushing me to build smarter, more inclusive technology.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>3+</h3>
+                            <p>Disciplines<br>(Code, AI, Design)</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Certifications<br>& Courses</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-wrapper reveal">
+                    <div class="about-image-glow"></div>
+                    <div class="profile-container">
+                        <div class="profile-frame">
+                            <!-- صورتكِ الشخصية: استبدلي رابط الصورة بملفكِ الحقيقي (Behance أو Google Drive أو رفع مباشر) -->
+                            <img src="img.jpeg" alt="Rawan Mohamed Ahmed" class="about-image" id="profile-pic">
+                        </div>
+                        <div class="photo-badge">
+                            <i class="fa-solid fa-user-astronaut"></i> Rawan Mohamed
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Designs Gallery Section (معرض أعمال التصاميم) -->
+    <section class="section-padding" id="designs-gallery" style="border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <h2 class="section-title reveal">My Graphic Designs</h2>
+            
+            <!-- فلاتر تصفية التصاميم -->
+            <div class="gallery-filter-container reveal">
+                <button class="filter-btn active" data-filter="all">All Designs</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="branding">Branding & Logos</button>
+                <button class="filter-btn" data-filter="posters">Posters & Banners</button>
+            </div>
+
+            <!-- شبكة عرض الصور والتصاميم التفاعلية -->
+            <div class="design-grid reveal">
+                
+                <!-- تصميم 1 (سوشيال ميديا) -->
+                <div class="design-card" data-category="social" onclick="openLightbox(this)">
+                    <img src=" تصميم English Academy-01.jpg" alt="Creative Social Media Feed Design">
+                    <div class="design-overlay">
+                        <h4>Social Campaign Design</h4>
+                        <p>Adobe Photoshop & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+                <div class="design-card" data-category="posters" onclick="openLightbox(this)">
+                    <img src="بوستر م. اسلام سمير النموذج 1.png" alt="Futuristic Creative Event Poster">
+                    <div class="design-overlay">
+                        <h4>Educational Event Poster</h4>
+                        <p>Photoshop & Digital Production</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+
+                <div class="design-card" data-category="posters" onclick="openLightbox(this)">
+                    <img src="مشروب طاقه.jpgنهائي-01.jpg" alt="Futuristic Creative Event Poster">
+                    <div class="design-overlay">
+                        <h4>Educational Event Poster</h4>
+                        <p>Photoshop & Digital Production</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+                
+
+                <!-- تصميم 4 (سوشيال ميديا) -->
+                <div class="design-card" data-category="social" onclick="openLightbox(this)">
+                    <img src="ديزاين كيان جروب العقاريه -01.jpg" alt="Tech Branding Posts">
+                    <div class="design-overlay">
+                        <h4>AI Technology Ads</h4>
+                        <p>Adobe Photoshop & Canva</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+                <!-- تصميم 5 (براندينج وشعارات) -->
+                <div class="design-card" data-category="branding" onclick="openLightbox(this)">
+                    <img src="MATCHA.jpg3-01.jpg" alt="Abstract Brand Guidelines Mockup">
+                    <div class="design-overlay">
+                        <h4>Creative Visual Guidelines</h4>
+                        <p>Adobe Photoshop & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+
+                                <!-- تصميم 5 (براندينج وشعارات) -->
+                <div class="design-card" data-category="branding" onclick="openLightbox(this)">
+                    <img src=" coffeshop [Recovered]-01.jpg" alt="Abstract Brand Guidelines Mockup">
+                    <div class="design-overlay">
+                        <h4>Creative Visual Guidelines</h4>
+                        <p>Adobe Photoshop & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+
+
+                <!-- تصميم 6 (بوسترات وبنرات) -->
+                <div class="design-card" data-category="posters" onclick="openLightbox(this)">
+                 <img src="سوشي النسخه النهائيه-01.jpg" alt="Futuristic Creative Event Poster">
+                    <div class="design-overlay">
+                        <h4>Artistic Brochure Banner</h4>
+                        <p>InDesign & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+                 <!-- تصميم 6 (بوسترات وبنرات) -->
+                <div class="design-card" data-category="posters" onclick="openLightbox(this)">
+                 <img src="TEDx.jfif" alt="Futuristic Creative Event Poster">
+                    <div class="design-overlay">
+                        <h4>Artistic Brochure Banner</h4>
+                        <p>InDesign & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+                 <!-- تصميم 6 (بوسترات وبنرات) -->
+                <div class="design-card" data-category="posters" onclick="openLightbox(this)">
+                 <img src="TEDx2.jfif" alt="Futuristic Creative Event Poster">
+                    <div class="design-overlay">
+                        <h4>Artistic Brochure Banner</h4>
+                        <p>InDesign & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+
+ <!-- تصميم 6 (بوسترات وبنرات) -->
+                <div class="design-card" data-category="posters" onclick="openLightbox(this)">
+                 <img src="TEDx3.png" alt="Futuristic Creative Event Poster">
+                    <div class="design-overlay">
+                        <h4>Artistic Brochure Banner</h4>
+                        <p>InDesign & Illustrator</p>
+                        <span class="view-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Screen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Robot Special Project Banner -->
+    <section class="section-padding special-project" id="special-project">
+        <div class="container">
+            <div class="glass ai-banner glass-hover reveal">
+                <span class="ai-tag"><i class="fa-solid fa-robot"></i> Current Special Project</span>
+                <h3 class="gradient-text">AI Educational Robot for Autism Support</h3>
+                <p>
+                    I am currently working on developing a specialized AI-powered educational robot designed to support and interact with children with disabilities, with a core focus on assisting children with Autism Spectrum Disorder (ASD). This project unites my passion for AI, programming, and educational technology for social good.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section-padding" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Professional Skills</h2>
+            <div class="skills-grid">
+                
+                <!-- Frontend -->
+                <div class="glass skill-category glass-hover reveal">
+                    <h4><i class="fa-solid fa-code"></i> Frontend Development</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Responsive UI</span>
+                        <span class="skill-tag">Web Optimization</span>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="glass skill-category glass-hover reveal">
+                    <h4><i class="fa-solid fa-terminal"></i> Programming</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Object-Oriented Programming</span>
+                    </div>
+                </div>
+
+                <!-- AI -->
+                <div class="glass skill-category glass-hover reveal">
+                    <h4><i class="fa-solid fa-brain"></i> Artificial Intelligence</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Prompt Engineering</span>
+                        <span class="skill-tag">AI Productivity Tools</span>
+                    </div>
+                </div>
+
+                <!-- Graphic Design -->
+                <div class="glass skill-category glass-hover reveal">
+                    <h4><i class="fa-solid fa-pen-nib"></i> Graphic Design</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Adobe Photoshop</span>
+                        <span class="skill-tag">Adobe Illustrator</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">Digital Media Production</span>
+                    </div>
+                </div>
+
+                <!-- Video Editing -->
+                <div class="glass skill-category glass-hover reveal">
+                    <h4><i class="fa-solid fa-video"></i> Video Editing</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Adobe Premiere Pro</span>
+                        <span class="skill-tag">Adobe After Effects</span>
+                        <span class="skill-tag">CapCut</span>
+                    </div>
+                </div>
+
+                <!-- Database & Soft Skills -->
+                <div class="glass skill-category glass-hover reveal">
+                    <h4><i class="fa-solid fa-database"></i> Database & Professional</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">SQL Fundamentals</span>
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Teamwork</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education -->
+<section class="section-padding" id="experience">
+    <div class="container">
+        <h2 class="section-title reveal">Experience & Education</h2>
+
+        <div class="timeline">
+
+            <!-- Generative AI Trainee | CIB Summer Internship 2026 -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass timeline-content glass-hover">
+                    <span class="timeline-date">Educational Project</span>
+                    <h4>Generative AI Trainee | CIB Summer Internship 2026</h4>
+                    <h5>CIB Egypt</h5>
+                    <ul>
+                        <li>Learned the fundamentals of Generative AI and Prompt Engineering.</li>
+                        <li>Explored real-world AI applications across different industries.</li>
+                        <li>Developed skills in AI-assisted problem solving and content generation.</li>
+                        <li>Gained knowledge of responsible AI practices and emerging technologies.</li>
+                        <li>Strengthened critical thinking, research, and innovation skills.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Freelance Frontend Developer & Designer -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass timeline-content glass-hover">
+                    <span class="timeline-date">Current</span>
+                    <h4>Freelance Frontend Developer & Designer</h4>
+                    <h5>Self-Employed</h5>
+                    <ul>
+                        <li>Building fully responsive, customized websites.</li>
+                        <li>Developing User Interfaces (UI) with modern aesthetics.</li>
+                        <li>Performing website optimization, performance improvements, and bug fixing.</li>
+                        <li>Creating visual assets and digital media for diverse clients.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- KidZania Educational Simulation Project -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass timeline-content glass-hover">
+                    <span class="timeline-date">Educational Project</span>
+                    <h4>Team Leader | Educational Project (KidZania Simulation)</h4>
+                    <h5>Cairo University Initiative</h5>
+                    <ul>
+                        <li>Led the development of a mini KidZania-inspired educational project for children.</li>
+                        <li>Managed team roles, delegated tasks, and ensured effective collaboration.</li>
+                        <li>Designed interactive activities that simulate real-life experiences to develop children's skills.</li>
+                        <li>Explored integrating AI-driven concepts to enhance assistive learning experiences for children.</li>
+                        <li>Strengthened leadership, problem-solving, and team coordination skills.</li>
+                        <li>Focused on creating a fun, engaging, and developmentally appropriate learning environment for early childhood.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass timeline-content glass-hover">
+                    <span class="timeline-date">Undergraduate Student</span>
+                    <h4>Bachelor's Degree in Educational Technology</h4>
+                    <h5>Cairo University</h5>
+                    <ul>
+                        <li>Focusing on the integration of technology within educational frameworks.</li>
+                        <li>Studying digital media production, programming, and learning systems.</li>
+                        <li>Developing AI and software projects targeting special education needs.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Scholarship -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass timeline-content glass-hover">
+                    <span class="timeline-date">Completed</span>
+                    <h4>Faculty of Computers and Artificial Intelligence Scholarship</h4>
+                    <h5>Cairo University</h5>
+                    <ul>
+                        <li>Awarded scholarship for advanced technical training.</li>
+                        <li>Deepened knowledge in Artificial Intelligence and modern computing methodologies.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Projects -->
+    <section class="section-padding" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="glass project-card glass-hover reveal">
+                    <div class="project-img">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <div class="project-info">
+                        <h4>Modern Cafe Website</h4>
+                        <p>A fully responsive frontend interface developed for a local cafe. Features a dynamic menu, responsive layout, and modern styling.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span> • <span>CSS3</span> • <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass project-card glass-hover reveal">
+                    <div class="project-img">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <div class="project-info">
+                        <h4>Driving Learning System</h4>
+                        <p>A logic-based software application designed to simulate and manage a driving learning curriculum using object-oriented principles.</p>
+                        <div class="project-tech">
+                            <span>C++ Programming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass project-card glass-hover reveal">
+                    <div class="project-img">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="project-info">
+                        <h4>Client Portfolio Websites</h4>
+                        <p>Multiple customized personal portfolio websites designed and developed from scratch to help clients showcase their professional work online.</p>
+                        <div class="project-tech">
+                            <span>HTML/CSS</span> • <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="glass project-card glass-hover reveal">
+                    <div class="project-img">
+                        <i class="fa-solid fa-children"></i>
+                    </div>
+                    <div class="project-info">
+                        <h4>KidZania Simulation Project</h4>
+                        <p>An interactive, gamified learning environment designed to build children's real-life skills, exploring AI integrations to enhance assistive education.</p>
+                        <div class="project-tech">
+                            <span>Team Leadership</span> • <span>Instructional Design</span> • <span>AI Concept</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section-padding" id="certifications">
+        <div class="container">
+            <h2 class="section-title reveal">Certificates & Courses</h2>
+            <div class="cert-grid">
+
+                                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                    <div class="cert-info">
+                        <h4>CIB Summer Internship 2026 – Generative AI</h4>
+                        <p>CIB Egypt</p>
+                    </div>
+                </div>
+                
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                    <div class="cert-info">
+                        <h4>Effective Leadership</h4>
+                        <p>HP LIFE</p>
+                    </div>
+                </div>
+
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <div class="cert-info">
+                        <h4>Data Science & Analytics</h4>
+                        <p>HP LIFE</p>
+                    </div>
+                </div>
+
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-brands fa-cuttlefish"></i></div>
+                    <div class="cert-info">
+                        <h4>C++ Programming (Excellent)</h4>
+                        <p>Shababna Initiative</p>
+                    </div>
+                </div>
+
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+                    <div class="cert-info">
+                        <h4>Python Programming</h4>
+                        <p>IPM</p>
+                    </div>
+                </div>
+
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="cert-info">
+                        <h4>Machine Learning</h4>
+                        <p>IPM</p>
+                    </div>
+                </div>
+
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="cert-info">
+                        <h4>Soft Skills</h4>
+                        <p>Google</p>
+                    </div>
+                </div>
+
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div class="cert-info">
+                        <h4>AI Tools and Productivity</h4>
+                        <p>Manara Platform</p>
+                    </div>
+                </div>
+                
+                <div class="glass cert-card glass-hover reveal">
+                    <div class="cert-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="cert-info">
+                        <h4>Youth Employment Prep</h4>
+                        <p>Preparation Program</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-wrap">
+                
+                <div class="contact-info reveal">
+                    <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.1rem;">
+                        Interested in working together on a web development project, graphic design task, or AI initiative? Feel free to reach out.
+                    </p>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:rawancoding1272007@gmail.com">rawancoding1272007@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <a href="tel:01121891384">01121891384</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                        <div class="contact-text">
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/rawanmohameddev1/" target="_blank">linkedin.com/in/rawanmohameddev1/</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass contact-form glass-hover reveal" style="padding: 2rem;">
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div class="input-group">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <input type="text" placeholder="Subject" required style="margin-top: 1.5rem;">
+                        <textarea placeholder="Your Message" required style="margin-top: 1.5rem;"></textarea>
+                        <button type="submit" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%; border-radius: 8px;">Send Message <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i></button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="socials">
+                <a href="mailto:rawancoding1272007@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/rawanmohameddev1/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <p>&copy; <span id="year"></span> Rawan Mohamed Ahmed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- نافذة العرض المكبرة للتصاميم -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></span>
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Zoomed Design">
+            <h4 class="lightbox-title" id="lightbox-title">Design Title</h4>
+        </div>
+    </div>
+
+    <!-- JavaScript (Vanilla) -->
+    <script src="script.js"></script>
+</body>
+</html>
